@@ -13,7 +13,7 @@ public class Main {
             System.out.println(weights[i]);
         }
 
-        int[] prices = {160, 200, 500, 1000};
+        int[] prices = {100, 200, 500, 1000};
         for (int i = 0; i < prices.length; i++) {
             System.out.println(prices[i]);
         }
@@ -55,11 +55,11 @@ public class Main {
         System.out.println();
 
 
-        int[] numbersTwo = new int[]{3, 2, 1};
-        for (int i = 0; i < numbersTwo.length; i++) {
+        int[] numbersTwo = new int[]{1, 2, 3};
+        for (int i = numbersTwo.length - 1; i >= 0; i--) {
             System.out.print(numbersTwo[i]);
 
-            if (i < numbersTwo.length - 1) {
+            if (i > 0) {
                 System.out.print(", ");
             }
         }
@@ -67,11 +67,11 @@ public class Main {
         System.out.println();
 
 
-        double[] weightsTwo = new double[]{9.986, 7.654, 1.57};
-        for (int i = 0; i < weightsTwo.length; i++) {
+        double[] weightsTwo = new double[]{1.57,7.654,9.986};
+        for (int i = weightsTwo.length - 1; i >= 0; i--) {
             System.out.print(weightsTwo[i]);
 
-            if (i < weightsTwo.length - 1) {
+            if (i > 0) {
                 System.out.print(", ");
             }
         }
@@ -79,11 +79,11 @@ public class Main {
         System.out.println();
 
 
-        int[] pricesTwo = {1000, 500, 200, 100};
-        for (int i = 0; i < pricesTwo.length; i++) {
+        int[] pricesTwo = {100,200,500,1000};
+        for (int i = pricesTwo.length - 1; i>=0; i--) {
             System.out.print(pricesTwo[i]);
 
-            if (i < pricesTwo.length - 1) {
+            if (i > 0) {
                 System.out.print(", ");
             }
         }
