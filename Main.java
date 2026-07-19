@@ -13,7 +13,7 @@ public class Main {
             System.out.println(weights[i]);
         }
 
-        int[] prices = {100, 200, 500, 1000};
+        int[] prices = {100, 200, 500};
         for (int i = 0; i < prices.length; i++) {
             System.out.println(prices[i]);
         }
@@ -43,7 +43,7 @@ public class Main {
         System.out.println();
 
 
-        int[] pricesOne = {100, 200, 500, 1000};
+        int[] pricesOne = {100, 200, 500};
         for (int i = 0; i < pricesOne.length; i++) {
             System.out.print(pricesOne[i]);
 
@@ -79,7 +79,7 @@ public class Main {
         System.out.println();
 
 
-        int[] pricesTwo = {100, 200, 500, 1000};
+        int[] pricesTwo = {100, 200, 500};
         for (int i = pricesTwo.length - 1; i >= 0; i--) {
             System.out.print(pricesTwo[i]);
 
