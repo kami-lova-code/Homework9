@@ -3,13 +3,13 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
 
-        int[] numbers = new int[]{1, 2, 3};
-        for (int i = 0; i < numbers.length; i++) {
-            System.out.println(numbers[i]);
+        int[] arr = new int[]{1, 2, 3};
+        for (int i = 0; i < arr.length; i++) {
+            System.out.println(arr[i]);
         }
 
         double[] weights = new double[]{1.57, 7.654, 9.986};
-        for (int i = 0; i < numbers.length; i++) {
+        for (int i = 0; i < weights.length; i++) {
             System.out.println(weights[i]);
         }
 
@@ -19,11 +19,11 @@ public class Main {
         }
 
 
-        int[] numbersOne = new int[]{1, 2, 3};
-        for (int i = 0; i < numbersOne.length; i++) {
-            System.out.print(numbersOne[i]);
+        int[] arrOne = new int[]{1, 2, 3};
+        for (int i = 0; i < arrOne.length; i++) {
+            System.out.print(arrOne[i]);
 
-            if (i < numbersOne.length - 1) {
+            if (i < arrOne.length - 1) {
                 System.out.print(", ");
             }
         }
@@ -55,9 +55,9 @@ public class Main {
         System.out.println();
 
 
-        int[] numbersTwo = new int[]{1, 2, 3};
-        for (int i = numbersTwo.length - 1; i >= 0; i--) {
-            System.out.print(numbersTwo[i]);
+        int[] arrTwo = new int[]{1, 2, 3};
+        for (int i = arrTwo.length - 1; i >= 0; i--) {
+            System.out.print(arrTwo[i]);
 
             if (i > 0) {
                 System.out.print(", ");
@@ -67,7 +67,7 @@ public class Main {
         System.out.println();
 
 
-        double[] weightsTwo = new double[]{1.57,7.654,9.986};
+        double[] weightsTwo = new double[]{1.57, 7.654, 9.986};
         for (int i = weightsTwo.length - 1; i >= 0; i--) {
             System.out.print(weightsTwo[i]);
 
@@ -79,8 +79,8 @@ public class Main {
         System.out.println();
 
 
-        int[] pricesTwo = {100,200,500,1000};
-        for (int i = pricesTwo.length - 1; i>=0; i--) {
+        int[] pricesTwo = {100, 200, 500, 1000};
+        for (int i = pricesTwo.length - 1; i >= 0; i--) {
             System.out.print(pricesTwo[i]);
 
             if (i > 0) {
@@ -91,18 +91,19 @@ public class Main {
         System.out.println();
 
 
-        int[] numberThree = new int[]{1, 2, 3};
-        for (int i = 0; i < numberThree.length; i++) {
+        int[] arrThree = {1, 2, 3};
 
-            if (numberThree[i] % 2 != 0) {
-                numberThree[i] += 1;
+            for (int i = 0; i < arrThree.length; i++) {
+                if (arrThree[i] % 2 != 0) {
+                    arrThree[i] += 1;
+                }
             }
+
+        System.out.println(Arrays.toString(arrThree));
+
         }
-
-        System.out.println(Arrays.toString(numberThree));
-
     }
-}
+
 
 
 
